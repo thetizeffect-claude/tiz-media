@@ -241,6 +241,23 @@
    ]
   },
   {
+   "key": "INS_launch_story",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-07T18:00:00-05:00",
+   "text": "New on our website",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/stories/story_INS_launch.jpg",
+      "alt": "New on our website: Insights, plain-English thinking on protecting what you've built."
+     }
+    }
+   ],
+   "instagram_type": "story",
+   "link": "https://www.thetizgroup.com/insights"
+  },
+  {
    "key": "LI_SEAN|2026-12-08T08:00:00-05:00",
    "channel": "LI_SEAN",
    "channelId": "6b118d4b8541f09ecb317ce4",
@@ -693,6 +710,21 @@
     }
    ],
    "instagram_type": "post"
+  },
+  {
+   "key": "INS_launch_LI_TIZ",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-12T09:30:00-05:00",
+   "text": "Something new on thetizgroup.com: Insights.\n\nPlain-English thinking on protecting what you've built. Our first three articles:\n• What TIZ stands for, in practice\n• Get it right the first time\n• The coverage gap hiding in a bad online review\n\nRead them at https://www.thetizgroup.com/insights\n\n#TheTIZEffect #PrivateClient",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/INS_launch.jpg",
+      "alt": "Hand holding house keys, with the TIZ logo and the headline: Insights, plain-English thinking on protecting what you've built."
+     }
+    }
+   ]
   },
   {
    "key": "IG_STORY|2026-12-12T10:00:00-05:00",
