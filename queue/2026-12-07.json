@@ -1,0 +1,744 @@
+{
+ "week": "2026-12-07",
+ "approved": true,
+ "note": "Approved by Sean. Loader schedules earliest future items not yet in Buffer, up to 10 scheduled.",
+ "items": [
+  {
+   "key": "IG|2026-12-04T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-04T11:30:00-05:00",
+   "text": "When life outgrows standard insurance, you need an advisor, not another policy.\n\nHomes in more than one state. A collection that has grown quietly. Cars, staff, liability. We coordinate it all as one plan, and we stay in your corner through renewals, life changes and claims.\n\nBased in Palm Beach Gardens. Serving families wherever they live.\n\n#PrivateClient #PalmBeachGardens #PalmBeach #Jupiter #HobeSound #TheTIZEffect",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/S3_private_client.jpg",
+      "alt": "When life outgrows standard insurance, you need an advisor, not another policy."
+     }
+    }
+   ],
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG|2026-12-04T11:40:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-04T11:40:00-05:00",
+   "text": "Boutique attention. National capability. Tireless advocacy.\n\nThat's the promise behind every relationship at The TIZ Group, and it's why we're back here: to share how we think about protecting what you've built.\n\nStart a conversation: link in bio.\n\n#TheTIZEffect #PalmBeachGardens #PrivateClient",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/S1_logo_tagline.jpg",
+      "alt": "Boutique attention. National capability. Tireless advocacy."
+     }
+    }
+   ],
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG|2026-12-04T11:50:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-04T11:50:00-05:00",
+   "text": "We don't sell insurance. We protect what people have built.\n\nThe TIZ Group is a boutique insurance and risk advisory firm for successful families, property owners and businesses. Follow along for the questions no one asks until it matters.\n\n#PalmBeachGardens #PrivateClient #RealEstateInvesting #InsuranceAdvisor #TheTIZEffect",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/S2_who_is_tiz.jpg",
+      "alt": "We don't sell insurance. We protect what people have built."
+     }
+    }
+   ],
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-04T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-04T12:00:00-05:00",
+   "text": "New on our feed",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/stories/story_S3_private_client.jpg",
+      "alt": "New on our feed: When life outgrows standard insurance, you need an advisor, not another policy."
+     }
+    }
+   ],
+   "instagram_type": "story"
+  },
+  {
+   "key": "IG_STORY|2026-12-04T12:10:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-04T12:10:00-05:00",
+   "text": "New on our feed",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/stories/story_S1_logo_tagline.jpg",
+      "alt": "New on our feed: Boutique attention. National capability. Tireless advocacy."
+     }
+    }
+   ],
+   "instagram_type": "story"
+  },
+  {
+   "key": "IG_STORY|2026-12-04T12:20:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-04T12:20:00-05:00",
+   "text": "New on our feed",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/stories/story_S2_who_is_tiz.jpg",
+      "alt": "New on our feed: We don't sell insurance. We protect what people have built."
+     }
+    }
+   ],
+   "instagram_type": "story"
+  },
+  {
+   "key": "IG|2026-12-05T09:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-05T09:30:00-05:00",
+   "text": "What's in a name? Three letters. One standard.\n\nTransparency. Integrity. Zeal. It's how we work with every client, from the first conversation to the claim you hope never happens.\n\nSwipe through.\n\n#TheTIZEffect #PalmBeachGardens #PrivateClient #InsuranceAdvisor",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C1_01.jpg",
+      "alt": "What's in a name? Three letters. One standard."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C1_02.jpg",
+      "alt": "What's in a name? Three letters. One standard."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C1_03.jpg",
+      "alt": "What's in a name? Three letters. One standard."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C1_04.jpg",
+      "alt": "What's in a name? Three letters. One standard."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C1_05.jpg",
+      "alt": "What's in a name? Three letters. One standard."
+     }
+    }
+   ],
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-05T10:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-05T10:00:00-05:00",
+   "text": "New on our feed",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/stories/story_C1_01.jpg",
+      "alt": "New on our feed: What's in a name? Three letters. One standard."
+     }
+    }
+   ],
+   "instagram_type": "story"
+  },
+  {
+   "key": "IG|2026-12-06T09:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-06T09:30:00-05:00",
+   "text": "Most people buy insurance. Very few have an advisor. That's the difference we built TIZ around.\n\nStart a conversation: link in bio.\n\n#PalmBeachGardens #PrivateClient #InsuranceAdvisor #TheTIZEffect",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/clip1_who_is_tiz_9x16.mp4"
+     }
+    }
+   ],
+   "instagram_type": "reel"
+  },
+  {
+   "key": "IG_STORY|2026-12-06T10:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-06T10:00:00-05:00",
+   "text": "New on our feed",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/clip1_who_is_tiz_9x16.mp4"
+     }
+    }
+   ],
+   "instagram_type": "story"
+  },
+  {
+   "key": "LI_SEAN|2026-12-07T08:00:00-05:00",
+   "channel": "LI_SEAN",
+   "channelId": "6b118d4b8541f09ecb317ce4",
+   "dueAt": "2026-12-07T08:00:00-05:00",
+   "text": "For years, almost every new TIZ client found us the same way: someone they trusted introduced us.\n\nThat's still my favorite way to meet people. But it also means a lot of families, property owners and business owners who should know us have never heard our name.\n\nSo starting this week, we're going to share what we've learned, out loud:\n\n\u2022 The questions no one asks about your homes, your properties and your business\n\u2022 What really happens behind the scenes when a claim or a renewal gets hard\n\u2022 Why price is only one part of the decision\n\nI grew up in my family's general contracting business, built and ran a 40,000-square-foot training facility, and still manage our family's real estate portfolio. I started The TIZ Group to be the advisor I'd want for my own family and business.\n\nIf something we share makes you look twice at your own situation, that's the point. Follow along.\n\nBoutique attention. National capability. Tireless advocacy.\n\n#TheTIZEffect #PrivateClient #RealEstate",
+   "assets": []
+  },
+  {
+   "key": "IG|2026-12-07T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-07T11:30:00-05:00",
+   "text": "Every building you add changes the plan.\n\nA new acquisition. A property moved into a new entity. A change in tenants, vacancies or how the space is used. Each one shifts what needs protecting, and we keep your coverage in step with your portfolio so nothing falls through the cracks between closings.\n\nOwn investment property? Start a conversation: link in bio.\n\n#RealEstateInvesting #CommercialRealEstate #PropertyOwners #PalmBeachGardens #TheTIZEffect",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/S5_real_estate.jpg",
+      "alt": "Every building you add changes the plan."
+     }
+    }
+   ],
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-07T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-07T12:00:00-05:00",
+   "text": "New on our feed",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/stories/story_S5_real_estate.jpg",
+      "alt": "New on our feed: Every building you add changes the plan."
+     }
+    }
+   ],
+   "instagram_type": "story"
+  },
+  {
+   "key": "LI_TIZ|2026-12-07T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-07T12:00:00-05:00",
+   "text": "We don't sell insurance. We protect what people have built.\n\nThe TIZ Group is a boutique insurance and risk advisory firm for successful families, real estate owners and businesses of every kind. We're based in Palm Beach Gardens, with national capability.\n\nPrivate Client: homes, collections, cars and liability, coordinated as one plan.\nBusiness: practical risk advice, from property portfolios and associations to family companies.\n\nEvery week we'll share the questions worth asking before they matter. Follow along.\n\nStart a conversation: thetizgroup.com/contact\n\n#TheTIZEffect #PrivateClient #RealEstateInvesting",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/S2_who_is_tiz.jpg",
+      "alt": "We don't sell insurance. We protect what people have built."
+     }
+    }
+   ]
+  },
+  {
+   "key": "LI_SEAN|2026-12-08T08:00:00-05:00",
+   "channel": "LI_SEAN",
+   "channelId": "6b118d4b8541f09ecb317ce4",
+   "dueAt": "2026-12-08T08:00:00-05:00",
+   "text": "Here's a question most owners of custom homes never get asked:\n\nIf the house disappeared tomorrow, what would it actually cost to rebuild it, with the same materials, the same workmanship and today's construction pricing?\n\nNot what it would sell for. What it would cost to build.\n\nMarket value and rebuild cost are different conversations. Local building costs, permit fees and code requirements can move that number in ways a quick estimate won't catch.\n\nSo before we look at any policy, we look at what it would take to rebuild where your home actually is.\n\nWe'd rather have that conversation before a loss than during one. If your home has changed, your protection may need to change with it.\n\nWhen did someone last walk through that number with you?\n\n#TheTIZEffect #PrivateClient #HomeInsurance",
+   "assets": []
+  },
+  {
+   "key": "IG|2026-12-08T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-08T11:30:00-05:00",
+   "text": "Moving to Florida, or splitting the year between two homes? Insurance works differently down here.\n\nHurricane deductibles, roof age, wind protection, flood: five things families coming from New York, New Jersey, Connecticut and the Midwest wish they'd known sooner.\n\nSave this for your move, and talk insurance before you're under contract.\n\n#MovingToFlorida #Snowbirds #PalmBeachGardens #Jupiter #HobeSound #TheTIZEffect",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C5_01.jpg",
+      "alt": "Moving to Florida, or splitting the year between two homes? Insurance works differently down here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C5_02.jpg",
+      "alt": "Moving to Florida, or splitting the year between two homes? Insurance works differently down here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C5_03.jpg",
+      "alt": "Moving to Florida, or splitting the year between two homes? Insurance works differently down here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C5_04.jpg",
+      "alt": "Moving to Florida, or splitting the year between two homes? Insurance works differently down here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C5_05.jpg",
+      "alt": "Moving to Florida, or splitting the year between two homes? Insurance works differently down here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C5_06.jpg",
+      "alt": "Moving to Florida, or splitting the year between two homes? Insurance works differently down here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C5_07.jpg",
+      "alt": "Moving to Florida, or splitting the year between two homes? Insurance works differently down here."
+     }
+    }
+   ],
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-08T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-08T12:00:00-05:00",
+   "text": "New on our feed",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/stories/story_C5_01.jpg",
+      "alt": "New on our feed: Moving to Florida, or splitting the year between two homes? Insurance works differently down here."
+     }
+    }
+   ],
+   "instagram_type": "story"
+  },
+  {
+   "key": "LI_TIZ|2026-12-08T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-08T12:00:00-05:00",
+   "text": "What's in a name? TIZ stands for how we work with every client.\n\nT is for Transparency: no hidden agendas. You get the reasoning, not just the recommendation.\nI is for Integrity: judgment over convenience, even when the conversation is hard.\nZ is for Zeal: the energy behind tireless advocacy.\n\nSwipe through the TIZ standard.\n\n#TheTIZEffect",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C1_01.jpg",
+      "alt": "What's in a name? TIZ stands for how we work with every client."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C1_02.jpg",
+      "alt": "What's in a name? TIZ stands for how we work with every client."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C1_03.jpg",
+      "alt": "What's in a name? TIZ stands for how we work with every client."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C1_04.jpg",
+      "alt": "What's in a name? TIZ stands for how we work with every client."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C1_05.jpg",
+      "alt": "What's in a name? TIZ stands for how we work with every client."
+     }
+    }
+   ]
+  },
+  {
+   "key": "LI_SEAN|2026-12-09T08:00:00-05:00",
+   "channel": "LI_SEAN",
+   "channelId": "6b118d4b8541f09ecb317ce4",
+   "dueAt": "2026-12-09T08:00:00-05:00",
+   "text": "Most people buy insurance. Very few have an advisor.\n\nWe made a short video on who TIZ is: who we serve, the questions we ask, and what advocacy looks like when the answer isn't easy.\n\nWorth 90 seconds if you own a home you love, a portfolio you've built, or a business that has grown faster than its insurance.\n\nWhat's one question you wish someone had asked before you bought your last policy?\n\n#TheTIZEffect #PrivateClient #RealEstateInvesting",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/V1_who_is_tiz_16x9.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "key": "IG|2026-12-09T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-09T11:30:00-05:00",
+   "text": "Anyone can promise great service. The real test is what happens when the answer isn't easy.\n\nThat's when an advisor earns the title.\n\n#PrivateClient #PalmBeachGardens #InsuranceAdvisor #TheTIZEffect",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/clip4_advocacy_9x16.mp4"
+     }
+    }
+   ],
+   "instagram_type": "reel"
+  },
+  {
+   "key": "IG_STORY|2026-12-09T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-09T12:00:00-05:00",
+   "text": "New on our feed",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/clip4_advocacy_9x16.mp4"
+     }
+    }
+   ],
+   "instagram_type": "story"
+  },
+  {
+   "key": "LI_TIZ|2026-12-09T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-09T12:00:00-05:00",
+   "text": "Who is TIZ, in 90 seconds.\n\nPrivate Client. Real estate. Businesses of every kind. One standard: preparation, clear advice and tireless advocacy before, during and after placement.\n\nStart a conversation: thetizgroup.com/contact\n\n#TheTIZEffect",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/V1_who_is_tiz_16x9.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "key": "LI_SEAN|2026-12-10T08:00:00-05:00",
+   "channel": "LI_SEAN",
+   "channelId": "6b118d4b8541f09ecb317ce4",
+   "dueAt": "2026-12-10T08:00:00-05:00",
+   "text": "I've managed my family's real estate portfolio for years as its leasing manager. Here's what that taught me about insurance:\n\nThe policy is rarely the problem. The gaps are.\n\nA building gets bought and the coverage catches up later. A lease says the tenant carries insurance, and no one checks the certificate. A vendor works on the property under contract language no one has read since it was signed.\n\nNone of that shows up on a premium invoice. All of it shows up on a bad day.\n\nWhen we work with property owners, we start with the portfolio: what you own, how it's held, who's on site, and what your leases and vendor contracts say about who pays when something goes wrong.*\n\nOwning real estate is a business. It deserves a risk plan, not a stack of policies.\n\n*We review contracts from an insurance and risk transfer perspective only. We don't provide legal advice.\n\n#TheTIZEffect #RealEstateInvesting",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/S4_business.jpg",
+      "alt": "I've managed my family's real estate portfolio for years as its leasing manager. Here's what that taught me about insura"
+     }
+    }
+   ]
+  },
+  {
+   "key": "IG|2026-12-10T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-10T11:30:00-05:00",
+   "text": "Most clients are surprised by how much we handle.\n\nRebuild costs checked locally. Coverage in place before you drive the new car home. Your roof, generator and water shutoff valves documented, so the care you've taken gets credit.\n\nSeven things we take on, so you don't have to. Save this for your next renewal.\n\n#PrivateClient #PalmBeachGardens #HobeSound #Jupiter #LuxuryHomes #TheTIZEffect",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C2_01.jpg",
+      "alt": "Most clients are surprised by how much we handle."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C2_02.jpg",
+      "alt": "Most clients are surprised by how much we handle."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C2_03.jpg",
+      "alt": "Most clients are surprised by how much we handle."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C2_04.jpg",
+      "alt": "Most clients are surprised by how much we handle."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C2_05.jpg",
+      "alt": "Most clients are surprised by how much we handle."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C2_06.jpg",
+      "alt": "Most clients are surprised by how much we handle."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C2_07.jpg",
+      "alt": "Most clients are surprised by how much we handle."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C2_08.jpg",
+      "alt": "Most clients are surprised by how much we handle."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C2_09.jpg",
+      "alt": "Most clients are surprised by how much we handle."
+     }
+    }
+   ],
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-10T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-10T12:00:00-05:00",
+   "text": "New on our feed",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/stories/story_C2_01.jpg",
+      "alt": "New on our feed: Most clients are surprised by how much we handle."
+     }
+    }
+   ],
+   "instagram_type": "story"
+  },
+  {
+   "key": "LI_TIZ|2026-12-10T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-10T12:00:00-05:00",
+   "text": "Insurance is only part of the job.\n\nFor property owners, real estate investors and businesses of every kind, most of our work is risk management: helping you prevent problems, prepare for the ones you can't prevent, and get through them when they happen.\n\nSix things clients are surprised we take on. Swipe through.\n\n*We review contracts from an insurance and risk transfer perspective only. We don't provide legal advice, and we're glad to work alongside your attorney.\n\n#TheTIZEffect #RealEstateInvesting",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C4_01.jpg",
+      "alt": "Insurance is only part of the job."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C4_02.jpg",
+      "alt": "Insurance is only part of the job."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C4_03.jpg",
+      "alt": "Insurance is only part of the job."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C4_04.jpg",
+      "alt": "Insurance is only part of the job."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C4_05.jpg",
+      "alt": "Insurance is only part of the job."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C4_06.jpg",
+      "alt": "Insurance is only part of the job."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C4_07.jpg",
+      "alt": "Insurance is only part of the job."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C4_08.jpg",
+      "alt": "Insurance is only part of the job."
+     }
+    }
+   ]
+  },
+  {
+   "key": "LI_SEAN|2026-12-11T08:00:00-05:00",
+   "channel": "LI_SEAN",
+   "channelId": "6b118d4b8541f09ecb317ce4",
+   "dueAt": "2026-12-11T08:00:00-05:00",
+   "text": "Anyone can tell you they provide great service.\n\nThe better question is what happens when the answer isn't easy.\n\nA renewal comes back with a number that doesn't make sense. A claim stalls. A carrier decides it no longer wants to write your property.\n\nThat's when an advisor earns the title.\n\nTo me, advocacy means staying involved, asking the next question and helping drive the issue toward resolution, not handing you a phone number and wishing you luck. And it isn't reserved for claims. It's preparing, explaining and following through, every day.\n\nSoon we'll start sharing some of those stories, anonymously, in a series we call The Advocate Files.\n\nIf you've ever felt alone in one of those moments, you know why this matters.\n\n#TheTIZEffect #PrivateClient",
+   "assets": []
+  },
+  {
+   "key": "IG|2026-12-11T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-11T11:30:00-05:00",
+   "text": "Palm Beach Gardens homeowners: has anyone asked what it would actually cost to rebuild your home today?\n\nMarket value and rebuild cost are different conversations. We check local building costs and fees where your homes are, whether that's Palm Beach Gardens, Hobe Sound or the home you still keep up north.\n\n#PalmBeachGardens #HobeSound #Snowbirds #PrivateClient #LuxuryHomes #TheTIZEffect",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/clip2_rebuild_question_9x16.mp4"
+     }
+    }
+   ],
+   "instagram_type": "reel"
+  },
+  {
+   "key": "IG_STORY|2026-12-11T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-11T12:00:00-05:00",
+   "text": "New on our feed",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/clip2_rebuild_question_9x16.mp4"
+     }
+    }
+   ],
+   "instagram_type": "story"
+  },
+  {
+   "key": "LI_TIZ|2026-12-11T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-11T12:00:00-05:00",
+   "text": "You won't find an instant quote here.\n\nYour family, your properties and your business are too important for an algorithm. Here's how we work:\n\n01 Conversation\n02 Discovery\n03 Recommendation\n04 Stewardship\n\nWe'd rather have that conversation before a loss than during one.\n\n#TheTIZEffect",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C3_01.jpg",
+      "alt": "You won't find an instant quote here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C3_02.jpg",
+      "alt": "You won't find an instant quote here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C3_03.jpg",
+      "alt": "You won't find an instant quote here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C3_04.jpg",
+      "alt": "You won't find an instant quote here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C3_05.jpg",
+      "alt": "You won't find an instant quote here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C3_06.jpg",
+      "alt": "You won't find an instant quote here."
+     }
+    }
+   ]
+  },
+  {
+   "key": "IG|2026-12-12T09:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-12T09:30:00-05:00",
+   "text": "You won't find an instant quote here.\n\nConversation. Discovery. Recommendation. Stewardship. Proper protection takes proper preparation, and we stay with you long after the policy is placed.\n\nMoving to Florida, or splitting the year between two homes? Start with a conversation. Link in bio.\n\n#MovingToFlorida #Snowbirds #PalmBeachGardens #PrivateClient #TheTIZEffect",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C3_01.jpg",
+      "alt": "You won't find an instant quote here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C3_02.jpg",
+      "alt": "You won't find an instant quote here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C3_03.jpg",
+      "alt": "You won't find an instant quote here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C3_04.jpg",
+      "alt": "You won't find an instant quote here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C3_05.jpg",
+      "alt": "You won't find an instant quote here."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/C3_06.jpg",
+      "alt": "You won't find an instant quote here."
+     }
+    }
+   ],
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-12T10:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-12T10:00:00-05:00",
+   "text": "New on our feed",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/stories/story_C3_01.jpg",
+      "alt": "New on our feed: You won't find an instant quote here."
+     }
+    }
+   ],
+   "instagram_type": "story"
+  },
+  {
+   "key": "IG|2026-12-13T09:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-13T09:30:00-05:00",
+   "text": "Many relationships begin with the business.\n\nReal estate investors, property owners, developers, associations and family companies: insurance is only part of the job. Advocacy is what happens when the answer isn't easy.\n\n#RealEstateInvesting #CommercialRealEstate #CondoBoard #FamilyBusiness #TheTIZEffect",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/clip3_business_advocacy_9x16.mp4"
+     }
+    }
+   ],
+   "instagram_type": "reel"
+  },
+  {
+   "key": "IG_STORY|2026-12-13T10:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-13T10:00:00-05:00",
+   "text": "New on our feed",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-07/clip3_business_advocacy_9x16.mp4"
+     }
+    }
+   ],
+   "instagram_type": "story"
+  }
+ ]
+}
