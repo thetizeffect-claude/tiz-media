@@ -1,0 +1,575 @@
+{
+ "week": "2026-12-14",
+ "approved": true,
+ "approved_by": "Sean, Fri Dec 11 09:23 ET (hooks: 1B 2A 3B 4A 5B 6B 7B 8A 9B 10B 11A 12A 13A 14A 15B)",
+ "note": "Approved by Sean. Loader schedules earliest future items not yet in Buffer, up to 10 scheduled PER channel. #11 uses Sean's headshot with his OK for this post. Music: Pixabay tracks Sean picked Dec 10.",
+ "items": [
+  {
+   "key": "LI_SEAN|2026-12-14T08:00:00-05:00",
+   "channel": "LI_SEAN",
+   "channelId": "6b118d4b8541f09ecb317ce4",
+   "dueAt": "2026-12-14T08:00:00-05:00",
+   "text": "3 things to check in your snow contract before the first storm up north.\n\nFor owners of buildings up north, the answer usually lives in a contract nobody has reread since it was signed.\n\nSwipe through the four questions I ask every property owner before the first big storm:\n\n1. Who is responsible for which walkways, lots and entrances, and when?\n2. Does the vendor's policy name you as an additional insured?*\n3. Does the contract's indemnity language line up with what the insurance actually covers?*\n4. Have you seen a current certificate, not last year's?\n\nIf any answer is \"I'm not sure,\" that's a short conversation worth having before January.\n\nSave this for your next vendor renewal.\n\n*We review contracts from an insurance and risk transfer perspective only. We aren't attorneys, and we're glad to work alongside yours.\n\n#TheTIZEffect #CommercialRealEstate",
+   "post_no": 1,
+   "hook_choice": "B",
+   "hook_type": "number checklist",
+   "assets": [
+    {
+     "document": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/D1_snow_contract.pdf",
+      "title": "4 snow-contract questions to ask before the first storm"
+     }
+    }
+   ]
+  },
+  {
+   "key": "IG|2026-12-14T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-14T11:30:00-05:00",
+   "text": "Leaving for the holidays? 7 things to do before you lock the door.\n\nWater damage is one of the most common problems in homes left empty for a few weeks, and most of it is preventable. Swipe for the checklist we give our own clients, from the main water shutoff to a 2-minute video walk-through.\n\nSave this for your next trip.\n\n#FloridaHomeowners #Snowbirds #HomeInsurance #TheTIZEffect",
+   "post_no": 2,
+   "hook_choice": "A",
+   "hook_type": "number checklist",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_01.jpg",
+      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_02.jpg",
+      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_03.jpg",
+      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_04.jpg",
+      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_05.jpg",
+      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_06.jpg",
+      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_07.jpg",
+      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_08.jpg",
+      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_09.jpg",
+      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
+     }
+    }
+   ],
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-14T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-14T12:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 2,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/stories/story_C2_01.jpg",
+      "alt": "New on our feed: Leaving for the holidays? 7 things to do before you lock the door."
+     }
+    }
+   ]
+  },
+  {
+   "key": "LI_TIZ|2026-12-14T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-14T12:00:00-05:00",
+   "text": "Property owners up north: 4 snow-contract questions to ask before the first storm.\n\nFor property owners and managers with buildings in snow country, the answer is usually decided long before the storm, in the vendor contract and the certificate behind it.\n\nFour questions to ask before the first big snowfall, in 6 slides.*\n\nStart a conversation: thetizgroup.com/contact\n\n*We review contracts from an insurance and risk transfer perspective only. We aren't attorneys, and we're glad to work alongside yours.\n\n#TheTIZEffect #PropertyManagement #CommercialRealEstate",
+   "post_no": 3,
+   "hook_choice": "B",
+   "hook_type": "audience + number",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/D1_01.jpg",
+      "alt": "Property owners up north: 4 snow-contract questions to ask before the first storm."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/D1_02.jpg",
+      "alt": "Property owners up north: 4 snow-contract questions to ask before the first storm."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/D1_03.jpg",
+      "alt": "Property owners up north: 4 snow-contract questions to ask before the first storm."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/D1_04.jpg",
+      "alt": "Property owners up north: 4 snow-contract questions to ask before the first storm."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/D1_05.jpg",
+      "alt": "Property owners up north: 4 snow-contract questions to ask before the first storm."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/D1_06.jpg",
+      "alt": "Property owners up north: 4 snow-contract questions to ask before the first storm."
+     }
+    }
+   ]
+  },
+  {
+   "key": "IG|2026-12-15T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-15T11:30:00-05:00",
+   "text": "Your review. Their lawsuit. Your policy?\n\nLiability and personal injury sound alike. They cover very different things, and many standard homeowners policies don't include personal injury automatically. The full article is on our website: tap the link in our bio.\n\nSend this to the friend who writes the reviews.\n\n#FloridaHomeowners #NewYork #UmbrellaInsurance #TheTIZEffect",
+   "post_no": 4,
+   "hook_choice": "A",
+   "hook_type": "punchy contrast",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/clipA_review_lawsuit_9x16.mp4"
+     }
+    }
+   ],
+   "instagram_type": "reel"
+  },
+  {
+   "key": "IG_STORY|2026-12-15T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-15T12:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 4,
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/clipA_review_lawsuit_9x16.mp4"
+     }
+    }
+   ],
+   "link": "https://www.thetizgroup.com/insights/personal-injury-coverage"
+  },
+  {
+   "key": "LI_TIZ|2026-12-15T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-15T12:00:00-05:00",
+   "text": "5 stars from a business owner. Read it before your next renewal.\n\n“The Tiz Group took the time to understand how we operate, the risks we face and where we're headed. … It's rare to find this kind of personal attention from a firm with national reach.”\n— 5-star Google review\n\nThank you for trusting us with your business insurance.\n\nStart a conversation: thetizgroup.com/contact\n\n#TheTIZEffect #SmallBusiness",
+   "post_no": 5,
+   "hook_choice": "B",
+   "hook_type": "client voice",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/S5_review.jpg",
+      "alt": "5 stars from a business owner. Read it before your next renewal."
+     }
+    }
+   ]
+  },
+  {
+   "key": "LI_SEAN|2026-12-16T08:00:00-05:00",
+   "channel": "LI_SEAN",
+   "channelId": "6b118d4b8541f09ecb317ce4",
+   "dueAt": "2026-12-16T08:00:00-05:00",
+   "text": "Liability and personal injury sound alike. On your policy, they cover 2 different things.\n\nMost people assume \"liability\" covers it. Often it covers one kind of liability: injuries and property damage. Claims about what you wrote or said fall under something different, personal injury, and many standard homeowners policies leave it out unless you add it.\n\nWe made a 90-second video on the difference and the three things I'd check on your own homeowners and umbrella policies. The full article is on our website:\nhttps://www.thetizgroup.com/insights/personal-injury-coverage\n\nIt's a short conversation, and exactly the kind of question no one asks until it matters. Send this to someone who writes a lot of reviews.\n\n#TheTIZEffect #PrivateClient",
+   "post_no": 6,
+   "hook_choice": "B",
+   "hook_type": "myth / contrast",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/V2_review_lawsuit_16x9.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "key": "IG|2026-12-16T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-16T11:30:00-05:00",
+   "text": "A property manager has keys to your home. 5 things your policy should say about that.\n\nHanding over the keys changes who is on site, who hires the vendors and how the home is used. Your policy should know all three. Swipe for the five questions we walk through with clients who split the year.\n\nSave this for when you hand over the keys.\n\n#FloridaHomeowners #Snowbirds #SeasonalHome #TheTIZEffect",
+   "post_no": 7,
+   "hook_choice": "B",
+   "hook_type": "surprise + number",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_01.jpg",
+      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_02.jpg",
+      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_03.jpg",
+      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_04.jpg",
+      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_05.jpg",
+      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_06.jpg",
+      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_07.jpg",
+      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
+     }
+    }
+   ],
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-16T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-16T12:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 7,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/stories/story_C7_01.jpg",
+      "alt": "New on our feed: A property manager has keys to your home. 5 things your policy should say about that."
+     }
+    }
+   ]
+  },
+  {
+   "key": "LI_TIZ|2026-12-16T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-16T12:00:00-05:00",
+   "text": "Your review. Their lawsuit. Your policy? 90 seconds on the coverage gap most homeowners miss.\n\nA one-star review can be read by thousands of people. If a business claims it cost them customers, the claim may have little merit, and you would still need a defense.\n\nRead the full article: https://www.thetizgroup.com/insights/personal-injury-coverage\n\nShare this with a homeowner who'd want to know.\n\n#TheTIZEffect #PrivateClient #HomeInsurance",
+   "post_no": 8,
+   "hook_choice": "A",
+   "hook_type": "punchy contrast",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/V2_review_lawsuit_16x9.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "key": "IG|2026-12-17T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-17T11:30:00-05:00",
+   "text": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review.\n\nLiability is the guest who slips on your stairs. Personal injury is the business that says your online review damaged its reputation. Many standard homeowners policies don't include the second one automatically. Swipe for the 3 questions to ask, and read the full article through the link in our bio.\n\nSave this for your next policy review.\n\n#FloridaHomeowners #NewJersey #UmbrellaInsurance #TheTIZEffect",
+   "post_no": 9,
+   "hook_choice": "B",
+   "hook_type": "number + consequence",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C9_01.jpg",
+      "alt": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C9_02.jpg",
+      "alt": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C9_03.jpg",
+      "alt": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C9_04.jpg",
+      "alt": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C9_05.jpg",
+      "alt": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C9_06.jpg",
+      "alt": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
+     }
+    }
+   ],
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-17T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-17T12:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 9,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/stories/story_C9_01.jpg",
+      "alt": "New on our feed: 5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
+     }
+    }
+   ],
+   "link": "https://www.thetizgroup.com/insights/personal-injury-coverage"
+  },
+  {
+   "key": "LI_TIZ|2026-12-17T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-17T12:00:00-05:00",
+   "text": "Business owners: does your general liability cover a claim over something you posted? Check 1 line.\n\nIt's called \"personal and advertising injury.\" It addresses non-physical harms such as libel, slander and invasion of privacy when they arise from your business or its advertising, and it can respond to claims tied to your marketing, such as using someone's advertising idea or wording without permission.\n\nLike any coverage, it has its own limits and exclusions, and they vary by policy. If your company replies to reviews, posts on social media or runs its own ads, it's worth knowing exactly what yours includes.\n\nRead more in our latest Insights article: https://www.thetizgroup.com/insights/personal-injury-coverage\n\nSend this to a business owner who answers reviews.\n\n#TheTIZEffect #SmallBusiness #BusinessInsurance",
+   "post_no": 10,
+   "hook_choice": "B",
+   "hook_type": "audience question",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/S10_business.jpg",
+      "alt": "Business owners: does your general liability cover a claim over something you posted? Check 1 line."
+     }
+    }
+   ]
+  },
+  {
+   "key": "LI_SEAN|2026-12-18T08:00:00-05:00",
+   "channel": "LI_SEAN",
+   "channelId": "6b118d4b8541f09ecb317ce4",
+   "dueAt": "2026-12-18T08:00:00-05:00",
+   "text": "You research every school and street before you move, and still get 1 thing wrong. Too often, it's the insurance.\n\nPicking the wrong coffee shop costs you a morning. Picking the wrong coverage usually shows up on the worst possible day: the day something goes wrong.\n\nWhen families come to us after a bad experience, the problem almost always started long before the claim. The policy was quoted, not built. Nobody asked what it would actually cost to rebuild the home, how it's owned, or what had changed since the last review.\n\nThat's why our first conversation takes longer than an online quote, on purpose. I wrote about it here:\nhttps://www.thetizgroup.com/insights/get-it-right-the-first-time\n\nWe'd rather have that conversation before a loss than during one. Share this with someone who just moved.\n\n#TheTIZEffect #PrivateClient",
+   "post_no": 11,
+   "hook_choice": "A",
+   "hook_type": "relatable story",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/S11_sean_take.jpg",
+      "alt": "You research every school and street before you move, and still get 1 thing wrong. Too often, it's the insurance."
+     }
+    }
+   ]
+  },
+  {
+   "key": "IG|2026-12-18T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-18T11:30:00-05:00",
+   "text": "3 questions a quick online quote never asks about your home.\n\nRebuild cost where your home actually is. How it's owned. Whether your liability has grown with your success. None of those answers fit in a web form, and all of them matter on the day of a claim. The full article is on our website: link in bio.\n\nSend this to someone who just bought a home.\n\n#MovingToFlorida #NewHomeowner #HomeInsurance #TheTIZEffect",
+   "post_no": 12,
+   "hook_choice": "A",
+   "hook_type": "number checklist",
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/reel2d_first_time_9x16.mp4"
+     }
+    }
+   ],
+   "instagram_type": "reel"
+  },
+  {
+   "key": "IG_STORY|2026-12-18T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-18T12:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 12,
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/reel2d_first_time_9x16.mp4"
+     }
+    }
+   ],
+   "link": "https://www.thetizgroup.com/insights/get-it-right-the-first-time"
+  },
+  {
+   "key": "LI_TIZ|2026-12-18T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-18T12:00:00-05:00",
+   "text": "The lowest bid can cost the most: 4 things to check before a contractor starts on your building.\n\n1. A current certificate of insurance, dated this year, not the one from the last job.\n2. Limits that match what your contract asks for.*\n3. You (and your lender or management company, if required) named as additional insured where the contract calls for it.*\n4. Workers' compensation in place for everyone who'll be on site.\n\nA low bid from a contractor without the right coverage can move the risk straight back onto you as the owner.\n\nStart a conversation: thetizgroup.com/contact\n\n*We review contracts from an insurance and risk transfer perspective only. We aren't attorneys, and we're glad to work alongside yours.\n\n#TheTIZEffect #CommercialRealEstate #PropertyOwners",
+   "post_no": 13,
+   "hook_choice": "A",
+   "hook_type": "myth + number",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/S13_lowest_bid.jpg",
+      "alt": "The lowest bid can cost the most: 4 things to check before a contractor starts on your building."
+     }
+    }
+   ]
+  },
+  {
+   "key": "IG|2026-12-19T09:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-19T09:30:00-05:00",
+   "text": "Your home up north sits empty until April? 4 things to check on your policy this week.\n\nMany homeowners policies treat a home left unoccupied differently, and frozen pipes don't wait for you to come back. Swipe for the 4 checks we run with clients who split the year between Florida and the Northeast.\n\nSave this before you head south.\n\n#FloridaHomeowners #Snowbirds #Connecticut #SeasonalHome #TheTIZEffect",
+   "post_no": 14,
+   "hook_choice": "A",
+   "hook_type": "scenario + number",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C14_01.jpg",
+      "alt": "Your home up north sits empty until April? 4 things to check on your policy this week."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C14_02.jpg",
+      "alt": "Your home up north sits empty until April? 4 things to check on your policy this week."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C14_03.jpg",
+      "alt": "Your home up north sits empty until April? 4 things to check on your policy this week."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C14_04.jpg",
+      "alt": "Your home up north sits empty until April? 4 things to check on your policy this week."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C14_05.jpg",
+      "alt": "Your home up north sits empty until April? 4 things to check on your policy this week."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C14_06.jpg",
+      "alt": "Your home up north sits empty until April? 4 things to check on your policy this week."
+     }
+    }
+   ],
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-19T10:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-19T10:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 14,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/stories/story_C14_01.jpg",
+      "alt": "New on our feed: Your home up north sits empty until April? 4 things to check on your policy this week."
+     }
+    }
+   ]
+  },
+  {
+   "key": "IG|2026-12-20T09:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-20T09:30:00-05:00",
+   "text": "5 stars from a client, word for word. Read it before your next renewal.\n\n“… we trust them with every line of our insurance. They always present us with options and take the time to explain the details, including the pros and cons of each, so we feel confident in every decision.”\n— 5-star Google review\n\nThank you for trusting us with your home insurance. Save this for your next renewal.\n\n#FloridaHomeowners #NewYork #PrivateClient #TheTIZEffect",
+   "post_no": 15,
+   "hook_choice": "B",
+   "hook_type": "client voice",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/S15_review.jpg",
+      "alt": "5 stars from a client, word for word. Read it before your next renewal."
+     }
+    }
+   ],
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-20T10:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-20T10:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 15,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/stories/story_S15_review.jpg",
+      "alt": "New on our feed: 5 stars from a client, word for word. Read it before your next renewal."
+     }
+    }
+   ]
+  }
+ ]
+}
