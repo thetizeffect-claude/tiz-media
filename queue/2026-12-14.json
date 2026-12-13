@@ -2,7 +2,7 @@
  "week": "2026-12-14",
  "approved": true,
  "approved_by": "Sean, Fri Dec 11 09:23 ET (hooks: 1B 2A 3B 4A 5B 6B 7B 8A 9B 10B 11A 12A 13A 14A 15B)",
- "note": "Approved by Sean. Loader schedules earliest future items not yet in Buffer, up to 10 scheduled PER channel. #11 uses Sean's headshot with his OK for this post. Music: Pixabay tracks Sean picked Dec 10. Dec 13: Instagram luxury pivot (Sean): Mon/Tue IG and Mon TIZ page swapped to 12 Days of Spotlight / Built to Impress (Sean approved batch 1, 09:56); Wed/Thu/Sat IG and Wed TIZ page pending batch 2.",
+ "note": "Approved by Sean. Loader schedules earliest future items not yet in Buffer, up to 10 scheduled PER channel. #11 uses Sean's headshot with his OK for this post. Music: Pixabay tracks Sean picked Dec 10. Dec 13: Instagram luxury pivot (Sean): Mon/Tue IG and Mon TIZ page swapped to 12 Days of Spotlight / Built to Impress (Sean approved batch 1, 09:56); Wed/Thu/Sat IG and Wed TIZ page pending batch 2. Dec 13 10:20: batch 2 (Wed/Thu IG + Wed TIZ page) approved and swapped.",
  "items": [
   {
    "key": "LI_SEAN|2026-12-14T08:00:00-05:00",
@@ -177,55 +177,44 @@
    "channel": "IG",
    "channelId": "6b118cfa8541f09ecb3179bb",
    "dueAt": "2026-12-16T11:30:00-05:00",
-   "text": "A property manager has keys to your home. 5 things your policy should say about that.\n\nHanding over the keys changes who is on site, who hires the vendors and how the home is used. Your policy should know all three. Swipe for the five questions we walk through with clients who split the year.\n\nSave this for when you hand over the keys.\n\n#FloridaHomeowners #Snowbirds #SeasonalHome #TheTIZEffect",
+   "text": "Would you rather? 2 gold watches. You only get to keep 1.\n\nDay 3 of 12: A is the everyday classic, made to be worn. B is the dress watch, saved for the right evening. Collectors argue about this one for hours.\n\nIn the safe or on the wrist? It matters more than you'd think.\n\nComment A or B, and send this to the collector who can never choose.\n\n#WatchCollector #FloridaCollectors #NortheastCollectors #TheTIZEffect",
    "post_no": 7,
    "hook_choice": "B",
    "hook_type": "surprise + number",
    "assets": [
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_01.jpg",
-      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/IG_D3_01.jpg",
+      "alt": "12 Days Day 3"
      }
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_02.jpg",
-      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/IG_D3_02.jpg",
+      "alt": "12 Days Day 3"
      }
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_03.jpg",
-      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/IG_D3_03.jpg",
+      "alt": "12 Days Day 3"
      }
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_04.jpg",
-      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/IG_D3_04.jpg",
+      "alt": "12 Days Day 3"
      }
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_05.jpg",
-      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_06.jpg",
-      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C7_07.jpg",
-      "alt": "A property manager has keys to your home. 5 things your policy should say about that."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/IG_D3_05.jpg",
+      "alt": "12 Days Day 3"
      }
     }
    ],
-   "instagram_type": "post"
+   "instagram_type": "post",
+   "pivot": true
   },
   {
    "key": "IG_STORY|2026-12-16T12:00:00-05:00",
@@ -238,77 +227,68 @@
    "assets": [
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/stories/story_C7_01.jpg",
-      "alt": "New on our feed: A property manager has keys to your home. 5 things your policy should say about that."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/story_D3.jpg",
+      "alt": "New on our feed"
      }
     }
-   ]
+   ],
+   "pivot": true
   },
   {
    "key": "LI_TIZ|2026-12-16T12:00:00-05:00",
    "channel": "LI_TIZ",
    "channelId": "6b118d4b8541f09ecb317ce3",
    "dueAt": "2026-12-16T12:00:00-05:00",
-   "text": "Your review. Their lawsuit. Your policy? 90 seconds on the coverage gap most homeowners miss.\n\nA one-star review can be read by thousands of people. If a business claims it cost them customers, the claim may have little merit, and you would still need a defense.\n\nRead the full article: https://www.thetizgroup.com/insights/personal-injury-coverage\n\nShare this with a homeowner who'd want to know.\n\n#TheTIZEffect #PrivateClient #HomeInsurance",
+   "text": "Would you rather own the marina or the boats? 1 question every owner should answer.\n\nThe marina runs docks, fuel, staff and a hundred owners' boats in its care every day of the year. Each boat, aircraft or truck in a fleet is a little business of its own, with its own crew and contracts.\n\nBoth are businesses. Both have a lot of moving parts, and each one deserves its own risk plan.\n\nStart a conversation: thetizgroup.com/contact\n\n#TheTIZEffect #MarineIndustry",
    "post_no": 8,
    "hook_choice": "A",
    "hook_type": "punchy contrast",
    "assets": [
     {
-     "video": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/V2_review_lawsuit_16x9.mp4"
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/LI_BTI2_01.jpg",
+      "alt": "Built to Impress"
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/LI_BTI2_02.jpg",
+      "alt": "Built to Impress"
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/LI_BTI2_03.jpg",
+      "alt": "Built to Impress"
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/LI_BTI2_04.jpg",
+      "alt": "Built to Impress"
      }
     }
-   ]
+   ],
+   "pivot": true
   },
   {
    "key": "IG|2026-12-17T11:30:00-05:00",
    "channel": "IG",
    "channelId": "6b118cfa8541f09ecb3179bb",
    "dueAt": "2026-12-17T11:30:00-05:00",
-   "text": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review.\n\nLiability is the guest who slips on your stairs. Personal injury is the business that says your online review damaged its reputation. Many standard homeowners policies don't include the second one automatically. Swipe for the 3 questions to ask, and read the full article through the link in our bio.\n\nSave this for your next policy review.\n\n#FloridaHomeowners #NewJersey #UmbrellaInsurance #TheTIZEffect",
+   "text": "Everyone sees your jet. Nobody sees the 4 things keeping it flying.\n\nDay 4 of 12: the private jet. Behind every departure are hangars, fuel, crews and schedules. Every aircraft is a little business of its own.\n\nSend this to the person who keeps theirs flying.\n\n#PrivateAviation #FloridaBusiness #NortheastBusiness #TheTIZEffect",
    "post_no": 9,
    "hook_choice": "B",
    "hook_type": "number + consequence",
    "assets": [
     {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C9_01.jpg",
-      "alt": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C9_02.jpg",
-      "alt": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C9_03.jpg",
-      "alt": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C9_04.jpg",
-      "alt": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C9_05.jpg",
-      "alt": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C9_06.jpg",
-      "alt": "5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/day4_jet_9x16.mp4"
      }
     }
    ],
-   "instagram_type": "post"
+   "instagram_type": "reel",
+   "pivot": true
   },
   {
    "key": "IG_STORY|2026-12-17T12:00:00-05:00",
@@ -320,13 +300,12 @@
    "post_no": 9,
    "assets": [
     {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/stories/story_C9_01.jpg",
-      "alt": "New on our feed: 5 claims your homeowners liability coverage may not touch. Swipe before you post that review."
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/day4_jet_9x16.mp4"
      }
     }
    ],
-   "link": "https://www.thetizgroup.com/insights/personal-injury-coverage"
+   "pivot": true
   },
   {
    "key": "LI_TIZ|2026-12-17T12:00:00-05:00",
