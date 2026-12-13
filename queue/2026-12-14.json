@@ -2,7 +2,7 @@
  "week": "2026-12-14",
  "approved": true,
  "approved_by": "Sean, Fri Dec 11 09:23 ET (hooks: 1B 2A 3B 4A 5B 6B 7B 8A 9B 10B 11A 12A 13A 14A 15B)",
- "note": "Approved by Sean. Loader schedules earliest future items not yet in Buffer, up to 10 scheduled PER channel. #11 uses Sean's headshot with his OK for this post. Music: Pixabay tracks Sean picked Dec 10.",
+ "note": "Approved by Sean. Loader schedules earliest future items not yet in Buffer, up to 10 scheduled PER channel. #11 uses Sean's headshot with his OK for this post. Music: Pixabay tracks Sean picked Dec 10. Dec 13: Instagram luxury pivot (Sean): Mon/Tue IG and Mon TIZ page swapped to 12 Days of Spotlight / Built to Impress (Sean approved batch 1, 09:56); Wed/Thu/Sat IG and Wed TIZ page pending batch 2.",
  "items": [
   {
    "key": "LI_SEAN|2026-12-14T08:00:00-05:00",
@@ -27,67 +27,19 @@
    "channel": "IG",
    "channelId": "6b118cfa8541f09ecb3179bb",
    "dueAt": "2026-12-14T11:30:00-05:00",
-   "text": "Leaving for the holidays? 7 things to do before you lock the door.\n\nWater damage is one of the most common problems in homes left empty for a few weeks, and most of it is preventable. Swipe for the checklist we give our own clients, from the main water shutoff to a 2-minute video walk-through.\n\nSave this for your next trip.\n\n#FloridaHomeowners #Snowbirds #HomeInsurance #TheTIZEffect",
-   "post_no": 2,
+   "text": "12 things you'd never want to replace. Day 1: the air-cooled 911.\n\nRestored, reimagined and often irreplaceable. Most collectors know what they paid. Fewer know what it would take to replace it.\n\nTwelve days, twelve remarkable things, from collector cars to cranes. Follow along through Christmas, and send this to the collector in your life.\n\n#CollectorCars #FloridaCollectors #NortheastCollectors #TheTIZEffect",
+   "post_no": "P1",
    "hook_choice": "A",
    "hook_type": "number checklist",
    "assets": [
     {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_01.jpg",
-      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_02.jpg",
-      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_03.jpg",
-      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_04.jpg",
-      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_05.jpg",
-      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_06.jpg",
-      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_07.jpg",
-      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_08.jpg",
-      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C2_09.jpg",
-      "alt": "Leaving for the holidays? 7 things to do before you lock the door."
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/day1_teaser_9x16.mp4"
      }
     }
    ],
-   "instagram_type": "post"
+   "instagram_type": "reel",
+   "pivot": true
   },
   {
    "key": "IG_STORY|2026-12-14T12:00:00-05:00",
@@ -99,78 +51,74 @@
    "post_no": 2,
    "assets": [
     {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/stories/story_C2_01.jpg",
-      "alt": "New on our feed: Leaving for the holidays? 7 things to do before you lock the door."
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/day1_teaser_9x16.mp4"
      }
     }
-   ]
+   ],
+   "pivot": true
   },
   {
    "key": "LI_TIZ|2026-12-14T12:00:00-05:00",
    "channel": "LI_TIZ",
    "channelId": "6b118d4b8541f09ecb317ce3",
    "dueAt": "2026-12-14T12:00:00-05:00",
-   "text": "Property owners up north: 4 snow-contract questions to ask before the first storm.\n\nFor property owners and managers with buildings in snow country, the answer is usually decided long before the storm, in the vendor contract and the certificate behind it.\n\nFour questions to ask before the first big snowfall, in 6 slides.*\n\nStart a conversation: thetizgroup.com/contact\n\n*We review contracts from an insurance and risk transfer perspective only. We aren't attorneys, and we're glad to work alongside yours.\n\n#TheTIZEffect #PropertyManagement #CommercialRealEstate",
-   "post_no": 3,
+   "text": "Own a landmark building? 3 things decide who pays when something goes wrong.\n\nFor owners of apartment communities, mixed-use projects and commercial buildings, the risk rarely sits in the policy. It sits in the vendor contracts, the tenant certificates and the weeks after a closing when the coverage hasn't caught up.\n\nSwipe for the three we look at first.*\n\nStart a conversation: thetizgroup.com/contact\n\n*We review contracts from an insurance and risk transfer perspective only. We aren't attorneys, and we're glad to work alongside yours.\n\n#TheTIZEffect #CommercialRealEstate",
+   "post_no": "P3",
    "hook_choice": "B",
    "hook_type": "audience + number",
    "assets": [
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/D1_01.jpg",
-      "alt": "Property owners up north: 4 snow-contract questions to ask before the first storm."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/LI_BTI1_01.jpg",
+      "alt": "Built to Impress"
      }
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/D1_02.jpg",
-      "alt": "Property owners up north: 4 snow-contract questions to ask before the first storm."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/LI_BTI1_02.jpg",
+      "alt": "Built to Impress"
      }
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/D1_03.jpg",
-      "alt": "Property owners up north: 4 snow-contract questions to ask before the first storm."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/LI_BTI1_03.jpg",
+      "alt": "Built to Impress"
      }
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/D1_04.jpg",
-      "alt": "Property owners up north: 4 snow-contract questions to ask before the first storm."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/LI_BTI1_04.jpg",
+      "alt": "Built to Impress"
      }
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/D1_05.jpg",
-      "alt": "Property owners up north: 4 snow-contract questions to ask before the first storm."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/D1_06.jpg",
-      "alt": "Property owners up north: 4 snow-contract questions to ask before the first storm."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/LI_BTI1_05.jpg",
+      "alt": "Built to Impress"
      }
     }
-   ]
+   ],
+   "pivot": true
   },
   {
    "key": "IG|2026-12-15T11:30:00-05:00",
    "channel": "IG",
    "channelId": "6b118cfa8541f09ecb3179bb",
    "dueAt": "2026-12-15T11:30:00-05:00",
-   "text": "Your review. Their lawsuit. Your policy?\n\nLiability and personal injury sound alike. They cover very different things, and many standard homeowners policies don't include personal injury automatically. The full article is on our website: tap the link in our bio.\n\nSend this to the friend who writes the reviews.\n\n#FloridaHomeowners #NewYork #UmbrellaInsurance #TheTIZEffect",
-   "post_no": 4,
+   "text": "40 trades. One site. Who pays when it goes wrong?\n\nDay 2 of 12: the tower crane. Steel, concrete and dozens of subcontractors, and every contract on this site says something different about who pays when something goes wrong.*\n\nBuilders and owners: send this to the person who reads your subcontracts.\n\n*We review contracts from an insurance and risk transfer perspective only. We aren't attorneys, and we're glad to work alongside yours.\n\n#FloridaConstruction #NewJersey #CommercialConstruction #TheTIZEffect",
+   "post_no": "P2",
    "hook_choice": "A",
    "hook_type": "punchy contrast",
    "assets": [
     {
      "video": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/clipA_review_lawsuit_9x16.mp4"
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/day2_crane_9x16.mp4"
      }
     }
    ],
-   "instagram_type": "reel"
+   "instagram_type": "reel",
+   "pivot": true
   },
   {
    "key": "IG_STORY|2026-12-15T12:00:00-05:00",
@@ -183,11 +131,11 @@
    "assets": [
     {
      "video": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/clipA_review_lawsuit_9x16.mp4"
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/day2_crane_9x16.mp4"
      }
     }
    ],
-   "link": "https://www.thetizgroup.com/insights/personal-injury-coverage"
+   "pivot": true
   },
   {
    "key": "LI_TIZ|2026-12-15T12:00:00-05:00",
