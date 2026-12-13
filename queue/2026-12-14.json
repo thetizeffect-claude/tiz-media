@@ -2,7 +2,7 @@
  "week": "2026-12-14",
  "approved": true,
  "approved_by": "Sean, Fri Dec 11 09:23 ET (hooks: 1B 2A 3B 4A 5B 6B 7B 8A 9B 10B 11A 12A 13A 14A 15B)",
- "note": "Approved by Sean. Loader schedules earliest future items not yet in Buffer, up to 10 scheduled PER channel. #11 uses Sean's headshot with his OK for this post. Music: Pixabay tracks Sean picked Dec 10. Dec 13: Instagram luxury pivot (Sean): Mon/Tue IG and Mon TIZ page swapped to 12 Days of Spotlight / Built to Impress (Sean approved batch 1, 09:56); Wed/Thu/Sat IG and Wed TIZ page pending batch 2. Dec 13 10:20: batch 2 (Wed/Thu IG + Wed TIZ page) approved and swapped.",
+ "note": "Approved by Sean. Loader schedules earliest future items not yet in Buffer, up to 10 scheduled PER channel. #11 uses Sean's headshot with his OK for this post. Music: Pixabay tracks Sean picked Dec 10. Dec 13: Instagram luxury pivot (Sean): Mon/Tue IG and Mon TIZ page swapped to 12 Days of Spotlight / Built to Impress (Sean approved batch 1, 09:56); Wed/Thu/Sat IG and Wed TIZ page pending batch 2. Dec 13 10:20: batch 2 (Wed/Thu IG + Wed TIZ page) approved and swapped. Dec 13 10:36: Sat Day 6 garage carousel approved (replaces #14); loader adds it when the queue cap frees.",
  "items": [
   {
    "key": "LI_SEAN|2026-12-14T08:00:00-05:00",
@@ -401,49 +401,44 @@
    "channel": "IG",
    "channelId": "6b118cfa8541f09ecb3179bb",
    "dueAt": "2026-12-19T09:30:00-05:00",
-   "text": "Your home up north sits empty until April? 4 things to check on your policy this week.\n\nMany homeowners policies treat a home left unoccupied differently, and frozen pipes don't wait for you to come back. Swipe for the 4 checks we run with clients who split the year between Florida and the Northeast.\n\nSave this before you head south.\n\n#FloridaHomeowners #Snowbirds #Connecticut #SeasonalHome #TheTIZEffect",
+   "text": "Rate this garage 1–10. Your car deserves a gallery, not a parking spot.\n\nDay 6 of 12: the collector's garage. Gallery lighting, polished concrete and every car parked like a sculpture. Not every collection lives at home, either: some cars live in storage, some travel to shows and some sit a few states away.\n\nWhere a car lives says a lot about how it's cared for.\n\nDrop your score in the comments, and send this to the collector whose garage belongs in a museum.\n\n#CollectorCars #FloridaCollectors #NortheastCollectors #TheTIZEffect",
    "post_no": 14,
-   "hook_choice": "A",
-   "hook_type": "scenario + number",
+   "hook_choice": "pivot",
+   "hook_type": "would-you-rather / rate",
    "assets": [
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C14_01.jpg",
-      "alt": "Your home up north sits empty until April? 4 things to check on your policy this week."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/IG_D6_01.jpg",
+      "alt": "Collector cars in a dark showroom: Rate this garage 1–10. Your car deserves a gallery, not a parking spot."
      }
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C14_02.jpg",
-      "alt": "Your home up north sits empty until April? 4 things to check on your policy this week."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/IG_D6_02.jpg",
+      "alt": "The garage is the new gallery: gallery lighting, polished concrete."
      }
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C14_03.jpg",
-      "alt": "Your home up north sits empty until April? 4 things to check on your policy this week."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/IG_D6_03.jpg",
+      "alt": "Not every collection lives at home."
      }
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C14_04.jpg",
-      "alt": "Your home up north sits empty until April? 4 things to check on your policy this week."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/IG_D6_04.jpg",
+      "alt": "Where it lives matters: climate, security and who holds the keys."
      }
     },
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C14_05.jpg",
-      "alt": "Your home up north sits empty until April? 4 things to check on your policy this week."
-     }
-    },
-    {
-     "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/C14_06.jpg",
-      "alt": "Your home up north sits empty until April? 4 things to check on your policy this week."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/IG_D6_05.jpg",
+      "alt": "Rate this garage 1–10 in the comments."
      }
     }
    ],
-   "instagram_type": "post"
+   "instagram_type": "post",
+   "pivot": true
   },
   {
    "key": "IG_STORY|2026-12-19T10:00:00-05:00",
@@ -456,11 +451,12 @@
    "assets": [
     {
      "image": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/stories/story_C14_01.jpg",
-      "alt": "New on our feed: Your home up north sits empty until April? 4 things to check on your policy this week."
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-14/pivot/story_D6.jpg",
+      "alt": "New on our feed: Rate this garage 1–10."
      }
     }
-   ]
+   ],
+   "pivot": true
   },
   {
    "key": "IG|2026-12-20T09:30:00-05:00",
