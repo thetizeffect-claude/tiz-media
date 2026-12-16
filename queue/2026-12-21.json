@@ -1,0 +1,516 @@
+{
+ "week": "2026-12-21",
+ "approved": true,
+ "approved_by": "Sean, Wed Dec 16 (hook A everywhere, 5B on #5; his headshot on #5 and #6; Stories for Days 5 and 7)",
+ "note": "Loader schedules earliest future items not yet in Buffer, up to 10 per channel. Day 5 and Day 7 Stories fall in the week before (Dec 18 and 20). #13 pulled, TIZ page has no post on Dec 25. #11 is a plain Christmas greeting at Sean's request (exempt from the hook rule).",
+ "items": [
+  {
+   "key": "IG_STORY|2026-12-18T17:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-18T17:00:00-05:00",
+   "text": "12 Days of Spotlight, Day 5: Every piece has a story. Does yours have a record?",
+   "instagram_type": "story",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/stories/story_D5_collection.jpg",
+      "alt": "12 Days of Spotlight, Day 5: Every piece has a story. Does yours have a record?"
+     }
+    }
+   ]
+  },
+  {
+   "key": "IG_STORY|2026-12-20T17:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-20T17:00:00-05:00",
+   "text": "12 Days of Spotlight, Day 7: One front door. Hundreds of moving parts behind it.",
+   "instagram_type": "story",
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/stories/story_D7_hotel.jpg",
+      "alt": "12 Days of Spotlight, Day 7: One front door. Hundreds of moving parts behind it."
+     }
+    }
+   ]
+  },
+  {
+   "key": "LI_SEAN|2026-12-21T08:00:00-05:00",
+   "channel": "LI_SEAN",
+   "channelId": "6b118d4b8541f09ecb317ce4",
+   "dueAt": "2026-12-21T08:00:00-05:00",
+   "text": "Condo board members: 3 pages of your master policy worth reading before renewal.\n\nMost boards see a summary. The answers people need later usually live in three places:\n\n1. The declarations page. Does the building limit reflect what it would cost to rebuild today?\n2. The deductible page. Wind, named storm and water damage often carry their own deductibles. How would the association fund one?\n3. The covered property page. Where does the association's coverage stop, and where does the unit owner's begin?*\n\nYou don't need to be an insurance expert to ask. You just need to know which pages to ask for.\n\nSave this for your next board meeting.\n\n*We review contracts and governing documents from an insurance and risk transfer perspective only. We aren't attorneys, and we're glad to work alongside yours.\n\n#TheTIZEffect #CondoBoard",
+   "post_no": 1,
+   "assets": [
+    {
+     "document": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C1_master_policy.pdf",
+      "title": "3 pages of your condo master policy worth reading"
+     }
+    }
+   ],
+   "hook_type": "audience + number"
+  },
+  {
+   "key": "IG|2026-12-21T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-21T11:30:00-05:00",
+   "text": "You picture the view. Your policy pictures the rebuild. 2 different homes.\n\nDay 8 of 12: the waterfront estate.\n\n1. The materials. Custom stone, glass and millwork rarely come off a shelf.\n2. The craftspeople. The people who built it the first time may be booked for years.\n3. The rules. Building codes may have changed since the day it was finished.\n\nThat's why rebuild cost and market value are different conversations in home insurance.\n\nSend this to someone who lives for that view.\n\n#FloridaHomeowners #Connecticut #WaterfrontHomes #TheTIZEffect",
+   "post_no": 2,
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day8_estate_9x16.mp4"
+     }
+    }
+   ],
+   "hook_type": "punchy contrast",
+   "instagram_type": "reel"
+  },
+  {
+   "key": "IG_STORY|2026-12-21T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-21T12:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 2,
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day8_estate_9x16.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "key": "LI_TIZ|2026-12-21T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-21T12:00:00-05:00",
+   "text": "Own a hotel? Guests see 1 lobby. Your policy sees 5 businesses under one roof.\n\n1. Rooms\n2. Kitchen and bar\n3. Events, with other people's vendors and contracts*\n4. Pool and spa\n5. Valet and parking\n\nEach one runs on its own people, equipment and schedule, and when one stops, the others feel it. Ask whether your coverage follows the income that part was bringing in.\n\nStart a conversation: thetizgroup.com/contact\n\n*We review contracts and governing documents from an insurance and risk transfer perspective only. We aren't attorneys, and we're glad to work alongside yours.\n\n#TheTIZEffect #Hospitality",
+   "post_no": 3,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C3_01.jpg",
+      "alt": "Sunlit hotel lobby: Own a hotel? Guests see 1 lobby. Your policy sees 5 businesses."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C3_02.jpg",
+      "alt": "Five businesses, one address: rooms, kitchen and bar, events, pool and spa, valet and parking."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C3_03.jpg",
+      "alt": "Hotel doors opening to the water: when one part stops, does your coverage follow the income?"
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C3_04.jpg",
+      "alt": "Five businesses deserve one coordinated plan. Start a conversation."
+     }
+    }
+   ],
+   "hook_type": "audience + number"
+  },
+  {
+   "key": "IG|2026-12-22T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-22T11:30:00-05:00",
+   "text": "You see the skyline. The owner sees 4 jobs that never stop.\n\nDay 9 of 12: the high-rise.\n\n1. The tenants, and the insurance each one carries.\n2. The vendors, everyone who works on the building.\n3. The systems: roof, glass, elevators and water.\n4. The rent. Does your property insurance follow the income if a floor has to close?\n\nSend this to the owner who knows every elevator by name.\n\n#CommercialRealEstate #FloridaRealEstate #NewYorkRealEstate #TheTIZEffect",
+   "post_no": 4,
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day9_tower_9x16.mp4"
+     }
+    }
+   ],
+   "hook_type": "number + contrast",
+   "instagram_type": "reel"
+  },
+  {
+   "key": "IG_STORY|2026-12-22T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-22T12:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 4,
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day9_tower_9x16.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "key": "LI_TIZ|2026-12-22T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-22T12:00:00-05:00",
+   "text": "Own 2 homes? Ask who would notice a problem at the empty one by tomorrow.\n\nA slow leak. A freezer that quits. An alarm with a dead battery. None of them are dramatic on day one. What matters is how soon someone notices, and many homeowners policies also look at how often an unoccupied home is checked.\n\nThree simple answers:\n\n1. A person with a key who walks through on a schedule.\n2. A water sensor or shutoff that alerts your phone.\n3. A written record of each visit.\n\nShare this with someone who splits the year between two homes.\n\nStart a conversation: thetizgroup.com/contact\n\n#TheTIZEffect #PrivateClient #SecondHome",
+   "post_no": 5,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/S5_second_home.jpg",
+      "alt": "Sean Thomas beside the words: Who would notice by tomorrow?"
+     }
+    }
+   ],
+   "hook_type": "audience question"
+  },
+  {
+   "key": "LI_SEAN|2026-12-23T08:00:00-05:00",
+   "channel": "LI_SEAN",
+   "channelId": "6b118d4b8541f09ecb317ce4",
+   "dueAt": "2026-12-23T08:00:00-05:00",
+   "text": "Full house this week? Before everyone leaves, film 1 thing: every room of your home.\n\nIt takes about ten minutes. Walk through with your phone, open the closets and drawers, and say out loud what things are. Don't forget the garage.\n\nHere's why I suggest it. After a loss, one of the hardest jobs is remembering what you owned. A video does that work now, while it's easy, and it helps us see whether your contents coverage still fits.\n\nStore a copy somewhere other than the house.\n\nSave this for a quiet hour this week.\n\n#TheTIZEffect #PrivateClient",
+   "post_no": 6,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/S12_walkthrough.jpg",
+      "alt": "Sean Thomas beside the words: Full house this week? Film every room."
+     }
+    }
+   ],
+   "hook_type": "timely + specific"
+  },
+  {
+   "key": "IG|2026-12-23T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-23T11:30:00-05:00",
+   "text": "Nobody films this part of owning your yacht: 4 questions before you leave the dock.\n\nDay 10 of 12: the yacht.\n\n1. Where are you allowed to cruise?\n2. Who's approved at the helm?\n3. Where does she go when a storm is named?\n4. What's on board, and how is it covered?\n\nGood answers to have before the season, not during it. Boat insurance varies a lot from one policy to the next.\n\nSend this to the captain in your life.\n\n#YachtLife #FloridaBoating #Northeast #TheTIZEffect",
+   "post_no": 7,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C8_01.jpg",
+      "alt": "Superyacht at the dock: Nobody films this part of owning your yacht: 4 questions before you leave the dock."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C8_02.jpg",
+      "alt": "Question 1: Where are you allowed to cruise?"
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C8_03.jpg",
+      "alt": "Question 2: Who's at the helm?"
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C8_04.jpg",
+      "alt": "Question 3: Where does she go when a storm is named?"
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C8_05.jpg",
+      "alt": "Question 4: What's on board?"
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C8_06.jpg",
+      "alt": "Send this to the captain in your life."
+     }
+    }
+   ],
+   "hook_type": "surprise + number",
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-23T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-23T12:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 7,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/stories/story_D10.jpg",
+      "alt": "New on our feed: Nobody films this part of owning your yacht: 4 questions before you leave the dock."
+     }
+    }
+   ]
+  },
+  {
+   "key": "LI_TIZ|2026-12-23T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-23T12:00:00-05:00",
+   "text": "Condo boards: 90 seconds on 1 hard renewal, and 3 things your board can take from it.\n\nAfter a fire in one of its buildings, a condominium association's renewal came back far higher than the board had planned for. The coverage had gaps, too. Their broker at the time told them to expect little to no relief the next year.\n\nThe board didn't accept that. They brought us in. We sat down with them, and we stayed involved right up until it was time for new quotes. They came out with much better coverage in the first year, and it improved again in the second.\n\nIt's the first of our Advocate Files: true stories, with the names kept private. Three things any board can take from it:\n\n1. Start early. The months before a renewal matter more than the last two weeks.\n2. Tell the whole story. Show underwriters what happened and what has changed since.\n3. Ask what's covered, not only what it costs.\n\nStart a conversation: thetizgroup.com/contact\n\n#TheTIZEffect #CondoBoard #PropertyManagement",
+   "post_no": 8,
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/V3_advocate_files_1_16x9.mp4"
+     }
+    }
+   ],
+   "hook_type": "audience + number"
+  },
+  {
+   "key": "IG|2026-12-24T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-24T11:30:00-05:00",
+   "text": "You see 18 holes. The owner sees 4 businesses before breakfast.\n\nDay 11 of 12: the golf club.\n\n1. The course: greens, irrigation and trees.\n2. The fleet: carts, mowers and everything that charges overnight.\n3. The clubhouse: the kitchen, the bar and the events.\n4. The people: staff, members and guests.\n\nAll of it ready before the first tee time. That's a lot for one property insurance program to keep up with.\n\nSend this to your favorite playing partner.\n\n#GolfLife #FloridaGolf #NortheastGolf #TheTIZEffect",
+   "post_no": 9,
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day11_golf_9x16.mp4"
+     }
+    }
+   ],
+   "hook_type": "number + contrast",
+   "instagram_type": "reel"
+  },
+  {
+   "key": "IG_STORY|2026-12-24T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-24T12:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 9,
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day11_golf_9x16.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "key": "LI_TIZ|2026-12-24T12:00:00-05:00",
+   "channel": "LI_TIZ",
+   "channelId": "6b118d4b8541f09ecb317ce3",
+   "dueAt": "2026-12-24T12:00:00-05:00",
+   "text": "4 things an instant quote can't see in your business.\n\n1. What your leases and contracts ask you to carry.*\n2. Your vehicles and equipment, and who operates them.\n3. How the business and its buildings are owned.\n4. What has grown since the last review.\n\nNone of those answers fit in a box on a web form. All of them matter on the day of a claim.\n\nRead the full article: https://www.thetizgroup.com/insights/get-it-right-the-first-time\n\nShare this with a business owner who renewed on autopilot this year.\n\n*We review contracts and governing documents from an insurance and risk transfer perspective only. We aren't attorneys, and we're glad to work alongside yours.\n\n#TheTIZEffect #BusinessInsurance",
+   "post_no": 10,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C10_01.jpg",
+      "alt": "Modern factory floor: 4 things an instant quote can't see in your business."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C10_02.jpg",
+      "alt": "1: Your leases and contracts."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C10_03.jpg",
+      "alt": "2: Your vehicles and equipment."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C10_04.jpg",
+      "alt": "3: How the business is owned."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C10_05.jpg",
+      "alt": "4: What has grown."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C10_06.jpg",
+      "alt": "We'd rather have that conversation before a loss than during one."
+     }
+    }
+   ],
+   "hook_type": "myth + number",
+   "link": "https://www.thetizgroup.com/insights/get-it-right-the-first-time"
+  },
+  {
+   "key": "LI_SEAN|2026-12-25T08:00:00-05:00",
+   "channel": "LI_SEAN",
+   "channelId": "6b118d4b8541f09ecb317ce4",
+   "dueAt": "2026-12-25T08:00:00-05:00",
+   "text": "Merry Christmas, from our family to yours.\n\nI'm grateful for the people who trust us to look after what matters to them, and for everyone who has said hello since we started sharing here this month.\n\nI hope today is full of good food, good company and nowhere else to be.\n\nSean\n\n#TheTIZEffect",
+   "post_no": 11,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/S11_christmas.jpg",
+      "alt": "A lit Christmas tree in a bright living room, with the words: Merry Christmas from our family to yours."
+     }
+    }
+   ],
+   "hook_type": "greeting, at your request"
+  },
+  {
+   "key": "IG|2026-12-25T11:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-25T11:30:00-05:00",
+   "text": "12 days of things worth protecting. The 12th is already at your table.\n\nFrom the air-cooled 911 to the 18th green, it's been a good run. None of it matters as much as whoever is at your table today.\n\nMerry Christmas, from our family to yours.\n\nWhich day was your favorite? Comment the number.\n\n#MerryChristmas #Florida #Northeast #TheTIZEffect",
+   "post_no": 12,
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day12_finale_9x16.mp4"
+     }
+    }
+   ],
+   "hook_type": "surprise + number",
+   "instagram_type": "reel"
+  },
+  {
+   "key": "IG_STORY|2026-12-25T12:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-25T12:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 12,
+   "assets": [
+    {
+     "video": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day12_finale_9x16.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "key": "IG|2026-12-26T09:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-26T09:30:00-05:00",
+   "text": "6 changes from this year your insurance should know about. Check them before January.\n\n1. You renovated or added on.\n2. You bought something special.\n3. A new car, or a new driver.\n4. A home sits empty longer, or it's rented.\n5. Ownership moved to a trust or an LLC.\n6. Someone now works in your home.\n\nOne \"yes\" is a good reason for a short conversation.\n\nSave this for your year-end list.\n\n#FloridaHomeowners #Snowbirds #HomeInsurance #TheTIZEffect",
+   "post_no": 14,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C13_01.jpg",
+      "alt": "Modern home lit at dusk: 6 changes from this year your insurance should know about."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C13_02.jpg",
+      "alt": "1: You renovated or added on."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C13_03.jpg",
+      "alt": "2: You bought something special."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C13_04.jpg",
+      "alt": "3: A new car, or a new driver."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C13_05.jpg",
+      "alt": "4: A home sits empty longer."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C13_06.jpg",
+      "alt": "5: Ownership changed."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C13_07.jpg",
+      "alt": "6: Someone works in your home."
+     }
+    },
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/C13_08.jpg",
+      "alt": "Did one of these happen this year? Let's talk before January."
+     }
+    }
+   ],
+   "hook_type": "number checklist",
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-26T10:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-26T10:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 14,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/stories/story_checklist.jpg",
+      "alt": "New on our feed: 6 changes from this year your insurance should know about. Check them before January."
+     }
+    }
+   ]
+  },
+  {
+   "key": "IG|2026-12-27T09:30:00-05:00",
+   "channel": "IG",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-27T09:30:00-05:00",
+   "text": "1 condo board president, word for word, on having an advisor who stays.\n\n“They stood by our side every single step of the way, working tirelessly right up until it was time for new quotes.”\n— Condominium association president, New York\n\nThank you for trusting us with your association's insurance.\n\nSend this to someone who sits on a condo board.\n\n#CondoBoard #NewYork #FloridaCondo #TheTIZEffect",
+   "post_no": 15,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/S15_review.jpg",
+      "alt": "Condominium building at sunset with a client quote: They stood by our side every single step of the way, working tirelessly right up until it was time for new quotes."
+     }
+    }
+   ],
+   "hook_type": "client voice",
+   "instagram_type": "post"
+  },
+  {
+   "key": "IG_STORY|2026-12-27T10:00:00-05:00",
+   "channel": "IG_STORY",
+   "channelId": "6b118cfa8541f09ecb3179bb",
+   "dueAt": "2026-12-27T10:00:00-05:00",
+   "text": "New on our feed",
+   "instagram_type": "story",
+   "post_no": 15,
+   "assets": [
+    {
+     "image": {
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/stories/story_review.jpg",
+      "alt": "New on our feed: 1 condo board president, word for word, on having an advisor who stays."
+     }
+    }
+   ]
+  }
+ ]
+}
