@@ -2,7 +2,7 @@
  "week": "2026-12-21",
  "approved": true,
  "approved_by": "Sean, Wed Dec 16 (hook A everywhere, 5B on #5; his headshot on #5 and #6; Stories for Days 5 and 7)",
- "note": "Loader schedules earliest future items not yet in Buffer, up to 10 per channel. Day 5 and Day 7 Stories fall in the week before (Dec 18 and 20). #13 pulled, TIZ page has no post on Dec 25. #11 is a plain Christmas greeting at Sean's request (exempt from the hook rule).",
+ "note": "Loader schedules earliest future items not yet in Buffer, up to 10 per channel. Day 5 and Day 7 Stories fall in the week before (Dec 18 and 20). #13 pulled, TIZ page has no post on Dec 25. #11 is a plain Christmas greeting at Sean's request (exempt from the hook rule). Dec 18: Sean chose to post Reels silent until a long-term music source is settled; the four Reels and their Stories now use silent copies (*_silent_9x16.mp4).",
  "items": [
   {
    "key": "IG_STORY|2026-12-18T17:00:00-05:00",
@@ -63,7 +63,7 @@
    "assets": [
     {
      "video": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day8_estate_9x16.mp4"
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day8_estate_silent_9x16.mp4"
      }
     }
    ],
@@ -81,7 +81,7 @@
    "assets": [
     {
      "video": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day8_estate_9x16.mp4"
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day8_estate_silent_9x16.mp4"
      }
     }
    ]
@@ -131,7 +131,7 @@
    "assets": [
     {
      "video": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day9_tower_9x16.mp4"
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day9_tower_silent_9x16.mp4"
      }
     }
    ],
@@ -149,7 +149,7 @@
    "assets": [
     {
      "video": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day9_tower_9x16.mp4"
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day9_tower_silent_9x16.mp4"
      }
     }
    ]
@@ -279,7 +279,7 @@
    "assets": [
     {
      "video": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day11_golf_9x16.mp4"
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day11_golf_silent_9x16.mp4"
      }
     }
    ],
@@ -297,7 +297,7 @@
    "assets": [
     {
      "video": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day11_golf_9x16.mp4"
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day11_golf_silent_9x16.mp4"
      }
     }
    ]
@@ -377,7 +377,7 @@
    "assets": [
     {
      "video": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day12_finale_9x16.mp4"
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day12_finale_silent_9x16.mp4"
      }
     }
    ],
@@ -395,7 +395,7 @@
    "assets": [
     {
      "video": {
-      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day12_finale_9x16.mp4"
+      "url": "https://raw.githubusercontent.com/thetizeffect-claude/tiz-media/main/2026-12-21/day12_finale_silent_9x16.mp4"
      }
     }
    ]
